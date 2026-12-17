@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360">
+<defs><radialGradient id="bg"><stop stop-color="#142c50"/><stop offset="1" stop-color="#070b14"/></radialGradient></defs>
+<rect width="480" height="360" rx="28" fill="url(#bg)"/>
+<circle cx="240" cy="180" r="145" fill="none" stroke="#168dff" stroke-opacity=".18" stroke-width="2"/>
+<path d="M115 170q10-60 70-60h110q60 0 70 60l20 100q8 42-35 42-18 0-32-18l-35-40h-86l-35 40q-14 18-32 18-43 0-35-42z" fill="#172338" stroke="#35b6ff" stroke-width="8"/>
+<path d="M190 170v65m-32-32h64" stroke="#e2f3ff" stroke-width="10" stroke-linecap="round"/>
+<circle cx="300" cy="180" r="11" fill="#35b6ff"/><circle cx="330" cy="210" r="11" fill="#35b6ff"/>
+<text x="240" y="340" fill="#a9dfff" font-family="Arial,sans-serif" font-size="15" text-anchor="middle" letter-spacing="4">JUNIOR GAMER</text>
+</svg>

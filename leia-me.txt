@@ -1,0 +1,11 @@
+JUNIOR GAMER — SITE INICIAL
+1. Extraia o ZIP.
+2. Abra a pasta junior_gamer_site.
+3. Publique o conteúdo da pasta no Netlify (ou conecte a pasta a um repositório GitHub).
+4. O arquivo principal é index.html e a pasta assets contém as imagens SVG ilustrativas.
+
+IMPORTANTE:
+- Os preços vieram de anúncios anteriores e precisam ser confirmados antes de divulgar.
+- Pendrive PS2 e acessórios estão como "Consulte" porque não há valor confirmado.
+- As imagens são ilustrações originais/ilustrativas, não fotos dos produtos físicos.
+- O site é uma vitrine estática inicial: não possui pagamento online nem painel administrativo conectado ao Supabase.

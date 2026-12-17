@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070b14">
+<title>Junior Gamer | Loja e Serviços</title>
+<style>
+:root{--bg:#070b14;--panel:#101827;--blue:#20aaff;--cyan:#65dcff;--text:#f4f8ff;--muted:#a8b6ca}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 75% -10%,#12315a 0,transparent 36%),var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{max-width:1160px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:#070b14ed;border-bottom:1px solid #183452;backdrop-filter:blur(12px)}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:900;letter-spacing:1px;font-size:22px}.brand span{color:var(--cyan);text-shadow:0 0 16px #168dff}
+nav .links{display:flex;gap:22px;color:var(--muted);font-size:14px}.cart{border:1px solid #247dc0;padding:10px 14px;border-radius:12px;background:#0c1b30}
+.hero{padding:72px 0 55px;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}.eyebrow{color:var(--cyan);font-weight:bold;letter-spacing:3px;font-size:12px}
+h1{font-size:clamp(38px,6vw,66px);line-height:1.02;margin:14px 0}.hero p{color:var(--muted);font-size:18px;line-height:1.6;max-width:620px}
+.hero-art{border:1px solid #1c5485;border-radius:28px;padding:14px;background:linear-gradient(145deg,#122c4b,#080e19);box-shadow:0 0 45px #0879c733}
+.hero-art img{width:100%;display:block;border-radius:18px}.btn{display:inline-block;background:linear-gradient(90deg,#0878d8,#20c4ff);color:#00101c;font-weight:800;padding:14px 20px;border-radius:12px;margin:12px 8px 0 0}
+.btn.secondary{background:#12233a;color:#dff5ff;border:1px solid #25669b}
+section{padding:42px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:22px}h2{font-size:30px;margin:0}.sub{color:var(--muted);margin:8px 0 0}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.card{background:linear-gradient(160deg,#121e31,#0b111d);border:1px solid #1a3858;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#0c1524}.card-body{padding:16px;display:flex;flex-direction:column;flex:1}.tag{font-size:11px;color:var(--cyan);letter-spacing:1.4px;text-transform:uppercase}.card h3{font-size:17px;margin:8px 0}.desc{font-size:13px;color:var(--muted);line-height:1.45;min-height:38px}.price{font-size:21px;font-weight:900;margin:13px 0;color:#fff}.price small{font-size:12px;color:var(--muted);font-weight:normal}.card .btn{margin-top:auto;text-align:center;padding:11px;font-size:13px}
+.note{border:1px solid #7a5a20;background:#2a2110;color:#f5d99a;padding:14px 16px;border-radius:12px;font-size:13px;line-height:1.5;margin-top:20px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service{display:flex;gap:14px;padding:18px;background:#101827;border:1px solid #1a3858;border-radius:16px}.service img{width:82px;height:82px;object-fit:cover;border-radius:12px}.service h3{margin:4px 0 7px}.service p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
+footer{border-top:1px solid #183452;padding:30px 0;color:var(--muted);font-size:14px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.float{position:fixed;right:18px;bottom:18px;background:#19c56b;color:#04150b;font-weight:900;padding:15px 18px;border-radius:50px;box-shadow:0 8px 28px #0008;z-index:8}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1fr;padding-top:45px}.services{grid-template-columns:1fr 1fr}.links{display:none!important}}
+@media(max-width:520px){.grid{grid-template-columns:1fr 1fr;gap:10px}.card-body{padding:12px}.card h3{font-size:15px}.price{font-size:17px}.services{grid-template-columns:1fr}.hero p{font-size:16px}.wrap{padding:0 14px}}
+</style></head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="#">JUNIOR <span>GAMER</span></a><div class="links"><a href="#produtos">Produtos</a><a href="#servicos">Serviços</a><a href="#contato">Contato</a></div><a class="cart" href="#produtos">🛒 Ver produtos</a></nav></div></header>
+<main>
+<div class="wrap hero"><div><div class="eyebrow">GAMES • ACESSÓRIOS • SERVIÇOS</div><h1>Sua loja gamer<br><span style="color:var(--cyan)">em um só lugar.</span></h1><p>Produtos e serviços para PlayStation e Xbox. Consulte disponibilidade e faça seu pedido diretamente pelo WhatsApp.</p><a class="btn" href="https://wa.me/5585981725868?text=Olá%2C%20vim%20pelo%20site%20Junior%20Gamer">Falar no WhatsApp</a><a class="btn secondary" href="#produtos">Explorar produtos</a></div>
+<div class="hero-art"><img src="assets/games.svg" alt="Ilustração gamer Junior Gamer"></div></div>
+<section id="produtos"><div class="wrap"><div class="section-head"><div><div class="eyebrow">CATÁLOGO</div><h2>Produtos em destaque</h2><p class="sub">Imagens ilustrativas; confirme modelo, conteúdo e disponibilidade antes de comprar.</p></div></div>
+<div class="grid">
+<article class="card"><img src="assets/ps2-hd.svg" alt="HD para PS2"><div class="card-body"><span class="tag">PlayStation 2</span><h3>HD 160 GB + 25 jogos</h3><div class="desc">Armazenamento com jogos para uso no sistema OPL.</div><div class="price">3x de R$ 70,00</div><a class="btn" href="https://wa.me/5585981725868?text=Tenho%20interesse%20no%20HD%20PS2%20160GB">Consultar pelo WhatsApp</a></div></article>
+<article class="card"><img src="assets/ps2-usb.svg" alt="Pendrive para PS2"><div class="card-body"><span class="tag">PlayStation 2</span><h3>Pendrive 32 GB + 10 jogos</h3><div class="desc">Opção para jogar no PS2 com OPL.</div><div class="price">Consulte <small>valor</small></div><a class="btn" href="https://wa.me/5585981725868?text=Qual%20o%20valor%20do%20pendrive%20PS2%2032GB%3F">Consultar pelo WhatsApp</a></div></article>
+<article class="card"><img src="assets/ps3-console.svg" alt="Serviços para PS3"><div class="card-body"><span class="tag">PlayStation 3</span><h3>Loja de jogos PS3</h3><div class="desc">Serviço para consoles compatíveis.</div><div class="price">R$ 149,00</div><a class="btn" href="https://wa.me/5585981725868?text=Tenho%20interesse%20na%20loja%20de%20jogos%20PS3">Consultar pelo WhatsApp</a></div></article>
+<article class="card"><img src="assets/ps3-console.svg" alt="Instalação de jogos PS3"><div class="card-body"><span class="tag">PlayStation 3</span><h3>Instalação por jogo</h3><div class="desc">Instalação de jogos em console compatível.</div><div class="price">R$ 15,00 <small>por jogo</small></div><a class="btn" href="https://wa.me/5585981725868?text=Quero%20consultar%20instalação%20de%20jogos%20PS3">Consultar pelo WhatsApp</a></div></article>
+<article class="card"><img src="assets/ps4-console.svg" alt="Serviços para PS4"><div class="card-body"><span class="tag">PlayStation 4</span><h3>Instalação de jogos</h3><div class="desc">Consulte compatibilidade e disponibilidade.</div><div class="price">R$ 50,00 <small>valor anterior informado</small></div><a class="btn" href="https://wa.me/5585981725868?text=Quero%20consultar%20instalação%20de%20jogos%20PS4">Consultar pelo WhatsApp</a></div></article>
+<article class="card"><img src="assets/games.svg" alt="Pacote de jogos PS4"><div class="card-body"><span class="tag">PlayStation 4</span><h3>Pacote com 3 jogos</h3><div class="desc">Consulte títulos disponíveis e compatibilidade.</div><div class="price">R$ 120,00 <small>valor anterior informado</small></div><a class="btn" href="https://wa.me/5585981725868?text=Quero%20consultar%20o%20pacote%20de%203%20jogos%20PS4">Consultar pelo WhatsApp</a></div></article>
+<article class="card"><img src="assets/xbox-hd.svg" alt="SSD Xbox 360"><div class="card-body"><span class="tag">Xbox 360</span><h3>SSD 128 GB + 30 jogos</h3><div class="desc">Para Xbox 360 compatível com RGH.</div><div class="price">R$ 289,00</div><a class="btn" href="https://wa.me/5585981725868?text=Tenho%20interesse%20no%20SSD%20Xbox%20360">Consultar pelo WhatsApp</a></div></article>
+<article class="card"><img src="assets/controller.svg" alt="Controle gamer"><div class="card-body"><span class="tag">Acessórios</span><h3>Controles e acessórios</h3><div class="desc">Consulte modelos disponíveis para PlayStation e Xbox.</div><div class="price">Consulte <small>valor</small></div><a class="btn" href="https://wa.me/5585981725868?text=Quais%20controles%20e%20acessórios%20estão%20disponíveis%3F">Consultar pelo WhatsApp</a></div></article>
+</div><div class="note"><strong>Atenção:</strong> os preços exibidos foram recuperados de anúncios anteriores e ainda precisam ser confirmados como atuais. Os itens sem preço definido aparecem como “Consulte”. Não publique como oferta vigente sem revisar os valores.</div></div></section>
+<section id="servicos"><div class="wrap"><div class="eyebrow">ATENDIMENTO</div><h2>Serviços Junior Gamer</h2><p class="sub">Atendimento para consoles e serviços compatíveis.</p><div class="services">
+<div class="service"><img src="assets/ps2-usb.svg" alt=""><div><h3>PlayStation 2</h3><p>Produtos OPL, pendrives e HDs com jogos.</p></div></div>
+<div class="service"><img src="assets/ps3-console.svg" alt=""><div><h3>PlayStation 3</h3><p>Instalação de jogos e serviços para modelos compatíveis.</p></div></div>
+<div class="service"><img src="assets/ps4-console.svg" alt=""><div><h3>PlayStation 4</h3><p>Serviços e instalação de jogos offline, conforme compatibilidade.</p></div></div>
+<div class="service"><img src="assets/xbox-hd.svg" alt=""><div><h3>Xbox 360</h3><p>Instalação de jogos e armazenamento para consoles compatíveis.</p></div></div>
+<div class="service"><img src="assets/controller.svg" alt=""><div><h3>Acessórios</h3><p>Controles e acessórios para PlayStation e Xbox.</p></div></div>
+<div class="service"><img src="assets/service.svg" alt=""><div><h3>Atendimento</h3><p>Consulte disponibilidade, compatibilidade e condições pelo WhatsApp.</p></div></div>
+</div></div></section>
+</main>
+<footer id="contato"><div class="wrap foot"><div><strong style="color:white">JUNIOR GAMER</strong><p>Games, acessórios e serviços.</p></div><div>WhatsApp: (85) 98172-5868<br>Instagram: @juniorgamer455</div></div></footer>
+<a class="float" href="https://wa.me/5585981725868?text=Olá%2C%20vim%20pelo%20site%20Junior%20Gamer">WhatsApp</a>
+</body></html>
